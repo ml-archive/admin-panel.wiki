@@ -1,0 +1,2 @@
+- Update variables in the `_variables.scss` file located in `/Resources/Assets/Scss` (ie. `$primary-color`)
+- Compile the styles by running `gulp build`
