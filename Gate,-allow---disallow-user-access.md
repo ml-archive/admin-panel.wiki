@@ -1,8 +1,9 @@
-In swift
+```swift
 Gate.allow(backendUser, "super-admin")
+```
 
-in leaf
-
+```html
 #allow(request, "super-admin") {
     //Html here
 }
+```
