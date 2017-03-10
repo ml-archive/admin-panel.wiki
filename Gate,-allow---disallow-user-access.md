@@ -1,6 +1,12 @@
 swift
 ```swift
-Gate.allow(backendUser, "super-admin")
+Gate.allow(backendUser, "super-admin") // Returns Bool
+Gate.disallow(backendUser, "super-admin") // Returns Bool
+try Gate.allowOrFail(backendUser, "super-admin") // throws a 403 if user does not have access
+
+Gate.allow(request, "super-admin") // Returns Bool
+Gate.disallow(request, "super-admin") // Returns Bool
+try Gate.allowOrFail(request, "super-admin") // throws a 403 if user does not have access
 ```
 
 leaf
