@@ -8,3 +8,5 @@
 #form:passwordgroup(NAME, VALUE, FIELDSET, ATTR1, ATTR2 etc) (ex: #form:passwordgroup("passwordRepeat", nil, fieldset))
 #form:selectgroup(NAME, OPTIONS, FIELDSET, VALUE) (ex: #form:selectgroup("role", roles, fieldset, defaultRole))
 - OPTIONS should be [String : String]
+#allow(REQUEST, ROLE) (ex: #allow(request, "super-admin") {//Html here}
+```
