@@ -1,3 +1,11 @@
+The backend_users have a role which indicates their user level
+The roles can be configured in the adminpanel.json
+
+Index 0 in the array is highest user level and last in array is lowest
+
+Here is some examples of using the gate system
+
+
 swift
 ```swift
 Gate.allow(backendUser, "super-admin") // Returns Bool
